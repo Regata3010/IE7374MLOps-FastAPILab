@@ -113,3 +113,18 @@ FAST_API/
 - Automatic API documentation
 - Classification probabilities and confidence scores
 - Health check endpoint
+
+
+## Screenshots
+
+### API Running
+![API Running](screenshots/FastAPI.png)
+
+### Training the Model
+![Training](screenshots/Train.png)
+
+### Prediction
+![Prediction](screenshots/Predict.png)
+
+### Predict Batch 
+![Batch Prediction](screenshots/PredictBatch.png)
